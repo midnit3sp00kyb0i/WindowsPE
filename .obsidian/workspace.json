@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "a0321f2063726b8c",
+    "type": "split",
+    "children": [
+      {
+        "id": "c83ca616e07fc020",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a54782dc79d7118f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Windows Escalation/Methodology/Privileged Exploits/SeDebugPrivilege/lsass Dump.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "lsass Dump"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5b23b504a03c2c20",
+    "type": "split",
+    "children": [
+      {
+        "id": "57597424dad29b9c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a7cbca46a8e0d033",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "60fd25b8f0febf77",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0231aa1792761276",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 294.5
+  },
+  "right": {
+    "id": "03a36d98a94adee7",
+    "type": "split",
+    "children": [
+      {
+        "id": "a59646353c8a3d71",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6f7535b2338634cd",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "windows-privilege-cheatsheet.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for windows-privilege-cheatsheet"
+            }
+          },
+          {
+            "id": "f7be95f5ad1bb5dd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "windows-privilege-cheatsheet.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from windows-privilege-cheatsheet"
+            }
+          },
+          {
+            "id": "0648e62b6c3499c4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "da19c58b2d9e8ea5",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "8ebccb2e1818527a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "windows-privilege-cheatsheet.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of windows-privilege-cheatsheet"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "a54782dc79d7118f",
+  "lastOpenFiles": [
+    "Windows Privilege Escalation/Local PTH.md",
+    "Windows Privilege Escalation/Kerberos Ticket Extraction.md",
+    "Windows Escalation/Methodology/Protection & Evasion/Enumeration/Windows Defender Firewall Enumeration.md",
+    "Windows Escalation/Methodology/Protection & Evasion/new hit/Windows Defender Antivirus/Windows Defender Antivirus Enumeration.md",
+    "Windows Escalation/Methodology/Protection & Evasion/Enumeration/Windows Defender Antivirus Configuration.md",
+    "Windows Escalation/Methodology/Protection & Evasion/Enumeration/PowerShell Enumeration.md",
+    "Windows Escalation/Methodology/Protection & Evasion/Evasion/Powershell/PowerShell Enumeration.md",
+    "Windows Escalation/Methodology/Protection & Evasion/Bypasses/PowerShell Bypasses/PowerShell Configuration.md",
+    "Windows Escalation/Methodology/Protection & Evasion/Bypasses/PowerShell Bypasses/App Locker Restricted Bypass.md",
+    "Windows Escalation/Methodology/Protection & Evasion/Enumeration/AppLocker Configuration.md",
+    "Windows Escalation/Methodology/1 - Enumeration.md",
+    "Windows Escalation/Methodology/Protection & Evasion/Evasion/Powershell/PowerShell Bypasses.md",
+    "windows-privilege-cheatsheet.md",
+    "Windows Escalation/Methodology/Protection & Evasion/Enumeration/LAPS Configuration.md",
+    "Windows PE/Enumeration/Windows Local Enumeration.md",
+    "Windows Escalation/Methodology/Protection & Evasion/new hit/Windows Defender Firewall",
+    "Windows Escalation/Methodology/Protection & Evasion/new hit/Windows Defender Antivirus",
+    "Windows Escalation/Methodology/Protection & Evasion/Evasion/Powershell",
+    "Windows Escalation/Methodology/Protection & Evasion/new hit",
+    "Windows Escalation/Methodology/Windows PE/Evasion/Windows Defender Firewall/Windows Defender Firewall Enumeration.md",
+    "Windows Escalation/Methodology/Windows PE/Evasion/Windows Defender Antivirus/Windows Defender Antivirus Enumeration.md",
+    "Windows Escalation/Methodology/Windows PE/Evasion/Powershell/PowerShell Enumeration.md",
+    "Windows Escalation/Methodology/Windows PE/Evasion/Powershell/PowerShell Bypasses.md",
+    "Windows Escalation/Methodology/Windows PE/Evasion/Windows Defender Firewall",
+    "Windows Escalation/Methodology/Windows PE/Evasion/Windows Defender Antivirus",
+    "Windows Escalation/Methodology/Windows PE/Evasion/Powershell",
+    "Windows Escalation/Methodology/Windows PE/Evasion",
+    "Windows Escalation/Methodology/Windows PE/Enumeration/Windows Local Enumeration.md",
+    "Windows Escalation/Methodology/Windows PE/Credential Enumeration/PowerShell History.md",
+    "Windows Escalation/Methodology/Windows PE/Enumeration",
+    "Windows Escalation/Methodology/Windows PE/Credential Enumeration",
+    "Windows Escalation/Methodology/Privileged Exploits/Administrators/Service Creation.md",
+    "Windows Escalation/Methodology/Protection & Evasion/Bypasses/PowerShell Bypasses.md",
+    "Windows Escalation/Methodology/Evasion/Security Control Enumeration.md",
+    "Windows Escalation/Methodology/Tools/Shells & Payloads.md",
+    "Windows Escalation/Methodology/Tools/Tools List.md",
+    "Windows Escalation/Methodology/img/Pasted image 20260113153301.png"
+  ]
+}

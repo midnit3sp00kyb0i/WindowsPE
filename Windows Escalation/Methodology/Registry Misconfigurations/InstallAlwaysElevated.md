@@ -1,0 +1,1 @@
+Create a malicious `.msi` and install it. Can do with `msfvenom`.

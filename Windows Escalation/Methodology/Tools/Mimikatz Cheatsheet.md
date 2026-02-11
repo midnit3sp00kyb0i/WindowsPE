@@ -1,0 +1,23 @@
+https://adsecurity.org/?page_id=1821
+
+- [CRYPTO::Certificates](https://adsecurity.org/?page_id=1821#CRYPTOCertificates) – list/export certificates
+- [KERBEROS::Golden](https://adsecurity.org/?page_id=1821#KERBEROSGolden) – create golden/silver/trust tickets
+- [KERBEROS::List](https://adsecurity.org/?page_id=1821#KERBEROSList) – List all user tickets (TGT and TGS) in user memory. No special privileges required since it only displays the current user’s tickets.Similar to functionality of “klist”.
+- [KERBEROS::PTT](https://adsecurity.org/?page_id=1821#KERBEROSPTT) – pass the ticket. Typically used to inject a stolen or forged Kerberos ticket (golden/silver/trust).
+- [LSADUMP::DCSync](https://adsecurity.org/?page_id=1821#LSADUMPDCSync) – ask a DC to synchronize an object (get password data for account). No need to run code on DC.
+- [LSADUMP::LSA](https://adsecurity.org/?page_id=1821#LSADUMPLSA) – Ask LSA Server to retrieve SAM/AD enterprise (normal, patch on the fly or inject). Use to dump all Active Directory domain credentials from a Domain Controller or lsass.dmp dump file. Also used to get specific account credential such as krbtgt with the parameter /name: “/name:krbtgt”
+- [LSADUMP::SAM](https://adsecurity.org/?page_id=1821#LSADUMPSAM) – get the SysKey to decrypt SAM entries (from registry or hive). The SAM option connects to the local Security Account Manager (SAM) database and dumps credentials for local accounts. This is used to dump all local credentials on a Windows computer.
+- [LSADUMP::Trust](https://adsecurity.org/?page_id=1821#LSADUMPTrust) – Ask LSA Server to retrieve Trust Auth Information (normal or patch on the fly). Dumps trust keys (passwords) for all associated trusts (domain/forest).
+- [MISC::AddSid](https://adsecurity.org/?page_id=1821#MISCAddSid) – Add to SIDHistory to user account. The first value is the target account and the second value is the account/group name(s) (or SID). Moved to SID:modify as of May 6th, 2016.
+- [MISC::MemSSP](https://adsecurity.org/?page_id=1821#MISCMemSSP) – Inject a malicious Windows SSP to log locally authenticated credentials.
+- [MISC::Skeleton](https://adsecurity.org/?page_id=1821#MISCSkeleton) – Inject Skeleton Key into LSASS process on Domain Controller. This enables all user authentication to the Skeleton Key patched DC to use a “master password” (aka Skeleton Keys) as well as their usual password.
+- [PRIVILEGE::Debug](https://adsecurity.org/?page_id=1821#PRIVILEGEDebug) – get debug rights (this or Local System rights is required for many Mimikatz commands).
+- [SEKURLSA::Ekeys](https://adsecurity.org/?page_id=1821#SEKURLSAEkeys) – list Kerberos encryption keys
+- [SEKURLSA::Kerberos](https://adsecurity.org/?page_id=1821#SEKURLSAKerberos) – List Kerberos credentials for all authenticated users (including services and computer account)
+- [SEKURLSA::Krbtgt](https://adsecurity.org/?page_id=1821#SEKURLSAKrbtgt) – get Domain Kerberos service account (KRBTGT)password data
+- [SEKURLSA::LogonPasswords](https://adsecurity.org/?page_id=1821#SEKURLSALogonPasswords) – lists all available provider credentials. This usually shows recently logged on user and computer credentials.
+- [SEKURLSA::Pth](https://adsecurity.org/?page_id=1821#SEKURLSAPth) – Pass- theHash and Over-Pass-the-Hash
+- [SEKURLSA::Tickets](https://adsecurity.org/?page_id=1821#SEKURLSATickets) – Lists all available Kerberos tickets for all recently authenticated users, including services running under the context of a user account and the local computer’s AD computer account. Unlike kerberos::list, sekurlsa uses memory reading and is not subject to key export restrictions. sekurlsa can access tickets of others sessions (users).
+- [TOKEN::List](https://adsecurity.org/?page_id=1821#TOKENList) – list all tokens of the system
+- [TOKEN::Elevate](https://adsecurity.org/?page_id=1821#TOKENElevate) – impersonate a token. Used to elevate permissions to SYSTEM (default) or find a domain admin token on the box
+- [TOKEN::Elevate /domainadmin](https://adsecurity.org/?page_id=1821#TOKENElevate) – impersonate a token with Domain Admin credentials.
